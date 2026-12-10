@@ -9,7 +9,7 @@
 - **Price:** free on every TripStow account. TripStow Pro adds top airlines and aircraft, plus gates and live flight times.
 - **Works with:** ChatGPT, Claude (claude.ai, Claude Desktop, Claude mobile, Claude Code), Gemini, Perplexity and any client that supports remote MCP servers
 - **MCP Registry name:** `com.tripstow/tripstow`
-- **Website:** [tripstow.com](https://tripstow.com?utm_source=github&utm_medium=mcp-repo) · [Setup guide](https://tripstow.com/features/ai-assistants?utm_source=github&utm_medium=mcp-repo)
+- **Website:** [tripstow.com](https://tripstow.com?utm_source=github&utm_campaign=mcp-repo) · [Setup guide](https://tripstow.com/features/ai-assistants?utm_source=github&utm_campaign=mcp-repo)
 
 | Ask your assistant | Answered from your TripStow trips |
 |---|---|
@@ -41,7 +41,7 @@ All six tools are read only (`readOnlyHint: true`) and only ever see the signed-
 
 ## Set it up
 
-You need a free TripStow account: sign up at [tripstow.com](https://tripstow.com?utm_source=github&utm_medium=mcp-repo), or with the TripStow app on [iPhone](https://apps.apple.com/app/id6822969351) or [Android](https://play.google.com/store/apps/details?id=com.tripstow.app).
+You need a free TripStow account: sign up at [tripstow.com](https://tripstow.com?utm_source=github&utm_campaign=mcp-repo), or with the TripStow app on [iPhone](https://apps.apple.com/app/id6822969351) or [Android](https://play.google.com/store/apps/details?id=com.tripstow.app).
 
 In every assistant, the first time it uses TripStow you sign in with your usual TripStow login, and a TripStow page names the assistant and asks you to press **Connect**. TripStow emails you to say it was connected.
 
@@ -96,7 +96,7 @@ Any client that supports remote MCP servers with OAuth can use:
 }
 ```
 
-Step-by-step pictures for each assistant: [Use TripStow in ChatGPT, Claude, Gemini and Perplexity](https://tripstow.com/blog/tripstow-in-chatgpt-claude-gemini-perplexity?utm_source=github&utm_medium=mcp-repo).
+Step-by-step pictures for each assistant: [Use TripStow in ChatGPT, Claude, Gemini and Perplexity](https://tripstow.com/blog/tripstow-in-chatgpt-claude-gemini-perplexity?utm_source=github&utm_campaign=mcp-repo).
 
 ## Privacy
 
@@ -106,7 +106,7 @@ Step-by-step pictures for each assistant: [Use TripStow in ChatGPT, Claude, Gemi
 - What it reads goes to the company that runs the assistant, under that company's terms.
 - Disconnect any time in TripStow under **Settings**, **Connected AI assistants**. Access stops at once.
 
-Full details: [TripStow privacy policy](https://tripstow.com/privacy?utm_source=github&utm_medium=mcp-repo).
+Full details: [TripStow privacy policy](https://tripstow.com/privacy?utm_source=github&utm_campaign=mcp-repo).
 
 ## FAQ
 
@@ -134,4 +134,4 @@ Email [support@tripstow.com](mailto:support@tripstow.com) or open an issue in th
 
 ## Licence
 
-The files in this repository are under the [MIT licence](LICENSE). The TripStow service has its own [terms](https://tripstow.com/terms?utm_source=github&utm_medium=mcp-repo).
+The files in this repository are under the [MIT licence](LICENSE). The TripStow service has its own [terms](https://tripstow.com/terms?utm_source=github&utm_campaign=mcp-repo).
