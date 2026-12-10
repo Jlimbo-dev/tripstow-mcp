@@ -1,0 +1,25 @@
+{
+  "name": "tripstow",
+  "owner": {
+    "name": "TripStow",
+    "email": "support@tripstow.com"
+  },
+  "metadata": {
+    "description": "TripStow for Claude Code: ask about your own trips, flights, countries visited and travel stats.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "tripstow",
+      "source": "./plugins/tripstow",
+      "description": "Connects Claude to your TripStow travel history (read only): upcoming flights, trips, countries visited and travel stats.",
+      "version": "1.0.0",
+      "author": { "name": "TripStow", "email": "support@tripstow.com" },
+      "homepage": "https://tripstow.com/features/ai-assistants",
+      "repository": "https://github.com/Jlimbo-dev/tripstow-mcp",
+      "license": "MIT",
+      "keywords": ["travel", "flights", "trips", "itinerary", "flight-log", "countries-visited", "travel-stats", "mcp"],
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# TripStow MCP server
+
+> Remote, read-only MCP server at https://tripstow.com/mcp (Streamable HTTP, OAuth sign-in) that lets ChatGPT, Claude, Gemini, Perplexity and other MCP clients answer questions about a traveller's own TripStow trips, flights, countries visited and travel stats. Free on every TripStow account.
+
+TripStow (https://tripstow.com) is a free travel app: forward booking emails and it builds itineraries, a lifetime flight log, a countries-visited map and travel stats. iPhone, Android and web.
+
+## Tools
+- travel_stats: lifetime and per-year flights, distance, airports, countries; with Pro, top airlines and aircraft
+- upcoming_plans: next flights, trains and stays with local times, terminal and aircraft
+- list_trips: upcoming or past trips with ids and dates
+- trip_details: every plan in up to 25 trips, in order
+- countries_visited: every country visited and how, or one year's new countries
+- search_plans: search by airline, flight number, airport, city or name
+
+## Links
+- [README](https://github.com/Jlimbo-dev/tripstow-mcp#readme): setup for each assistant
+- [Setup guide](https://tripstow.com/features/ai-assistants)
+- [Step by step with pictures](https://tripstow.com/blog/tripstow-in-chatgpt-claude-gemini-perplexity)
+- [Privacy policy](https://tripstow.com/privacy)
+- MCP Registry name: com.tripstow/tripstow

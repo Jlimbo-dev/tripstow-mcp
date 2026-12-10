@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tripstow": {
+      "type": "http",
+      "url": "https://tripstow.com/mcp"
+    }
+  }
+}

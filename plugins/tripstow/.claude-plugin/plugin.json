@@ -1,0 +1,10 @@
+{
+  "name": "tripstow",
+  "description": "Connects Claude to your TripStow travel history (read only): upcoming flights, trips, countries visited and travel stats.",
+  "version": "1.0.0",
+  "author": { "name": "TripStow", "email": "support@tripstow.com", "url": "https://tripstow.com" },
+  "homepage": "https://tripstow.com/features/ai-assistants",
+  "repository": "https://github.com/Jlimbo-dev/tripstow-mcp",
+  "license": "MIT",
+  "keywords": ["travel", "flights", "trips", "itinerary", "flight-log", "countries-visited", "travel-stats", "mcp"]
+}

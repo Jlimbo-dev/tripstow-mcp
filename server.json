@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tripstow/tripstow",
+  "title": "TripStow",
+  "description": "Your own trips, flights, countries visited and travel stats from TripStow. Free beta, read only.",
+  "websiteUrl": "https://tripstow.com/features/ai-assistants",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tripstow.com/mcp"
+    }
+  ]
+}
