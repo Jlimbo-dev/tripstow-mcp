@@ -1,5 +1,7 @@
 # TripStow MCP server: your trips, flights and countries visited in ChatGPT, Claude, Gemini and Perplexity
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/jlimbo-dev/tripstow-mcp)
+
 **TripStow** is a free travel app that keeps every trip in one place: forward your booking emails (flights, hotels, trains, cruises, car hire) and it builds your itinerary, a lifetime flight log, a map of countries visited and your travel stats. The **TripStow MCP server** connects that travel history to the AI assistant you already use, so you can ask about your own trips in plain English.
 
 - **MCP server URL:** `https://tripstow.com/mcp`
